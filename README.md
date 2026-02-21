@@ -1,3 +1,2 @@
-# first-repo
-this is my first repository
-this 
+# Amazon EDA Project
+This is my first Amazon EDA project
