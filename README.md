@@ -1,2 +1,2 @@
 # Amazon EDA Project
-This is my first Amazon EDA project
+Exploratory data analysis project on amazon data
