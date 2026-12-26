@@ -1,2 +1,2 @@
 # Amazon EDA Project
-Exploratory data analysis project on Amazon Data set
+Exploratory data analysis project on Amazon Dataset
